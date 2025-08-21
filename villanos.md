@@ -1,4 +1,4 @@
 # Villanos
 Luthor
 Gorila Grood
-Lex lutor
+Lex luthor
