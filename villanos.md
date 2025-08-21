@@ -2,4 +2,6 @@
 Luthor
 Gorila Grood
 Lex luthor
-Acertijo
+Acertijo 
+
+# Notas
